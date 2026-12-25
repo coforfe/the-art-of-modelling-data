@@ -1,0 +1,23 @@
+:root { --fondo:#fbfaf8; --texto:#1c1a22; --suave:#6b6673; --linea:#e5e1da; --acento:#b85c12; }
+@media (prefers-color-scheme: dark) {
+  :root { --fondo:#14121a; --texto:#ece9f1; --suave:#a49fb0; --linea:#2e2a38; --acento:#f0a04b; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--fondo); color:var(--texto);
+       font: 17px/1.6 Charter, "Iowan Old Style", Georgia, serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+nav { text-align: right; font-size: .9rem; }
+a { color: var(--acento); }
+header { display: flex; gap: 2rem; align-items: flex-start; margin: 1.5rem 0 2.5rem; flex-wrap: wrap; }
+header img { max-width: 100%; height: auto; border-radius: 4px; box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+header > div { flex: 1 1 18rem; }
+h1 { line-height: 1.15; margin: 0 0 .5rem; font-size: 2.1rem; }
+.sub { color: var(--suave); font-size: 1.15rem; margin-top: 0; }
+h2 { font-size: 1.25rem; border-bottom: 1px solid var(--linea); padding-bottom: .3rem; margin-top: 2.2rem; }
+.botones { display: flex; gap: .75rem; flex-wrap: wrap; }
+.botones a { border: 1px solid var(--acento); border-radius: 6px; padding: .45rem .9rem; text-decoration: none; }
+.botones a.principal { background: var(--acento); color: var(--fondo); }
+ul.toc, ul.toc ul { list-style: none; padding-left: 0; }
+ul.toc ul { padding-left: 1.25rem; }
+ul.toc > li { margin-top: .5rem; }
+footer { margin-top: 3rem; color: var(--suave); font-size: .9rem; border-top: 1px solid var(--linea); padding-top: 1rem; }
